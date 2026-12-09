@@ -1,5 +1,5 @@
 {
-  "name": "n8n-sandbox-http",
+  "name": "@justice8096/n8n-sandbox-http",
   "version": "1.0.0",
   "description": "HTTP utility for n8n Code nodes using only built-in modules",
   "main": "src/index.js",
@@ -15,7 +15,7 @@
     "sandbox"
   ],
   "author": "Justice E. Chase",
-  "license": "MIT",
+  "license": "CC0-1.0",
   "repository": {
     "type": "git",
     "url": "https://github.com/yourusername/n8n-sandbox-http"

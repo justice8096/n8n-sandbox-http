@@ -1,0 +1,13 @@
+{
+  "name": "n8n-sandbox-http",
+  "version": "1.0.0",
+  "description": "Helps Claude write HTTP requests that work inside an n8n Code node, where axios, fetch and the URL constructor fail, using only the built-in http and https modules.",
+  "author": {
+    "name": "Justice E. Chase",
+    "url": "https://github.com/justice8096"
+  },
+  "license": "CC0-1.0",
+  "homepage": "https://github.com/justice8096/n8n-sandbox-http",
+  "repository": "https://github.com/justice8096/n8n-sandbox-http",
+  "keywords": ["n8n", "http", "code-node", "sandbox", "automation"]
+}
