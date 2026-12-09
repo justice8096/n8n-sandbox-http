@@ -1,6 +1,6 @@
 ---
 name: n8n-sandbox-http
-description: Make HTTP requests from n8n Code nodes despite sandbox restrictions
+description: "Make HTTP requests from n8n Code nodes despite sandbox restrictions"
 version: 0.1.0
 ---
 
